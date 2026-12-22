@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ligne 5: AP French review</title>
-<meta name="claude:search" content="A review site for the AP French Language and Culture exam in its May 2027 format, with a clean look built around a Paris metro map and one line per skill. Students play a conjugation arcade game, drill grammar, read, listen, write timed essays, rehearse the project presentation and study a large word bank with flashcards, quizzes and a still-learning list. Also: French practice app, conjugation trainer, AP exam prep.">
+<meta name="claude:search" content="A review site for the AP French Language and Culture exam in its May 2027 format, with a sunset photo of Paris and one metro-style line per skill. Students take timed practice exams with score reports, play a conjugation arcade game, drill grammar, read, listen, write timed essays, rehearse the project presentation and study a large word bank with flashcards, quizzes and a still-learning list. Also: French practice app, conjugation trainer, AP exam prep.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#1d1d1f,#f5f5f7);--soft:light-dark(#62626a,#a1a1a8);--tile:light-dark(#f5f5f7,#1c1c1e);--up:light-dark(#fff,#2c2c2f);--line:light-dark(#dcdce1,#3a3a3e);--blue:light-dark(#0a5bd3,#1766dc);--link:light-dark(#0a5bd3,#6eaaff);--ok:light-dark(#17693c,#7fd6a1);--no:light-dark(#b3202c,#ff9c9c);--river:light-dark(#dcebf7,#22313e);
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#1d1d1f,#f5f5f7);--soft:light-dark(#62626a,#a1a1a8);--tile:light-dark(#f5f5f7,#1c1c1e);--up:light-dark(#fff,#2c2c2f);--line:light-dark(#dcdce1,#3a3a3e);--blue:light-dark(#0a5bd3,#1766dc);--link:light-dark(#0a5bd3,#6eaaff);--ok:light-dark(#17693c,#7fd6a1);--no:light-dark(#b3202c,#ff9c9c);
 --v:#ffce00;--l:#7cc8ea;--e:#f59a4b;--r:#f49ab8;--o:#c4a3df;--m:#86cda6}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -40,15 +40,10 @@ nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;font-size:1
 .hero,.head{text-align:center}.hero p,.head p{margin-inline:auto;font-size:clamp(18px,2.1vw,22px);color:var(--soft)}.hero{padding-bottom:36px}
 .head{padding-block:clamp(36px,5vw,68px) clamp(16px,2vw,24px)}.head .b{margin-bottom:16px}.head+.band{padding-top:clamp(16px,2.5vw,32px)}
 .bento{display:grid;gap:16px}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.two2{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
-.home{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr)}.home .map{grid-row:span 2}
 .tl{background:var(--tile);border-radius:28px;padding:clamp(18px,2.4vw,30px);display:flex;flex-direction:column;justify-content:flex-end;color:var(--ink);text-decoration:none;transition:transform .3s}a.tl:hover{transform:scale(1.015)}
 .tl span{color:var(--soft);line-height:1.35}.tl.blue{background:var(--blue);color:#fff}.tl.blue span{color:#fff}.tl button{margin-top:14px;align-self:flex-start}
 .hot{background:light-dark(#dff3e7,#1d3a2a)}.hot span{color:light-dark(#38513f,#b9d9c5)}.tl.hot button:not(:disabled){background:var(--ink);color:var(--bg)}
 .num{font-size:clamp(38px,5.4vw,60px);line-height:1;letter-spacing:-.04em;margin-bottom:6px;font-variant-numeric:tabular-nums}
-.map{padding:14px}.map svg{display:block;width:100%;height:auto}.map text{fill:var(--ink);font-weight:600;font-size:24px;letter-spacing:-.02em}.map .n{fill:#1d1d1f}.map a:hover text:not(.n){text-decoration:underline}
-.lines{margin-top:20px}.lines a{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.2fr) 52px;gap:18px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
-.lines strong{font-size:20px;letter-spacing:-.02em}.lines small{display:block;color:var(--soft);font-size:15px}.lines .ct{text-align:right}.lines a:hover strong{color:var(--link)}
-.trk{display:flex;justify-content:space-between;align-items:center;height:8px;border-radius:4px;background:var(--c)}.trk i{width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}.trk i.d{background:var(--ink)}
 .exam{display:grid;gap:16px;margin:28px 0}.exam div{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:18px;align-items:center}.exam span{background:var(--c);color:#1d1d1f;border-radius:12px;padding:11px 16px;font-weight:600}.exam small{color:var(--soft);display:block;font-size:15px;font-weight:400}
 .opts{display:grid;gap:10px;margin:14px 0}.opts button{justify-content:flex-start;text-align:left;font-weight:400;border-radius:16px;padding:13px 18px;min-height:52px}.opts.wide{grid-template-columns:repeat(2,minmax(0,1fr))}.opts.wide button{min-height:76px;font-size:19px}
 .opts .ok,.opts .no{opacity:1;box-shadow:inset 0 0 0 2px var(--ok)}.opts .no{box-shadow:inset 0 0 0 2px var(--no)}.tile .opts button{background:var(--up)!important}
@@ -88,20 +83,40 @@ table{border-collapse:collapse;width:100%;font-size:17px}th,td{text-align:left;p
 details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:500;min-height:30px}
 .checks label{font-weight:400;font-size:17px;display:flex;gap:12px;align-items:center;min-height:44px;margin:0}.checks input{width:20px;min-height:20px;flex:none}
 footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line);padding-block:28px!important}
-@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}.home{grid-template-columns:repeat(2,minmax(0,1fr))}.home .map{grid-column:1/-1;grid-row:auto}.modes{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){header>div{flex-wrap:wrap;gap:0;padding-top:10px}nav{margin:0 -10px;width:calc(100% + 20px)}nav a{padding:0 10px}html{scroll-padding-top:104px}}
-@media(max-width:620px){.three{grid-template-columns:repeat(2,minmax(0,1fr))}.hot{grid-column:1/-1}.lines a{grid-template-columns:44px minmax(0,1fr) 52px}.lines .trk{grid-column:1/-1;grid-row:2}.exam div{grid-template-columns:minmax(0,1fr);gap:6px}.train{width:210px}.tl,.modes button{border-radius:22px}.modes button{padding:20px}.opts.wide{grid-template-columns:minmax(0,1fr)}.opts.wide button{min-height:58px}.match{grid-template-columns:repeat(3,minmax(0,1fr))}.match button{min-height:88px;font-size:15px}.keysTip{display:none}}
-@media(prefers-reduced-motion:no-preference){.run{offset-rotate:auto;animation:run 9s linear infinite alternate}@keyframes run{to{offset-distance:100%}}}
+.photo{position:relative;min-height:min(92vh,980px);display:grid;overflow:hidden;background:#24415f;color:#fff;text-align:center}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:22% 100%}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b1c33b3,#0b1c3366 42%,#0b1c3300 68%)}
+.photo>div{position:relative;z-index:1;padding:clamp(56px,11vh,120px) max(5vw,16px) 0;align-self:start}
+.photo h1{font-size:clamp(44px,7.6vw,96px)}.photo p{margin:18px auto 0;font-size:clamp(19px,2.2vw,25px);max-width:36em}.photo .row{margin-top:28px}
+.btn.wh{background:#fff;color:#1d1d1f;min-height:50px;padding-inline:26px}.btn.wh:hover{background:#e9e9ee}.btn.gl{background:#0b1c3399;color:#fff;min-height:50px;padding-inline:26px;box-shadow:inset 0 0 0 1px #ffffff80}.btn.gl:hover{background:#0b1c33cc}
+.four{grid-template-columns:repeat(4,minmax(0,1fr))}h2.ctr{text-align:center}
+.six{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}.six .tl{justify-content:flex-start;gap:4px;min-height:230px}.six .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:auto;padding-bottom:28px}.six .b{color:#1d1d1f}.six strong{font-size:28px;letter-spacing:-.03em;line-height:1.1}.six small{color:var(--soft);font-size:15px;margin-top:8px}
+.ring{width:44px;height:44px;fill:none;stroke-width:5;stroke-linecap:round}.ring circle{stroke:light-dark(#dcdce1,#3a3a3e)}
+.sets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.setc{justify-content:flex-start;gap:4px}.setc p{margin:4px 0}.setc p:nth-of-type(2){margin-bottom:auto}.setc .two2{margin-top:10px}.tl.setc button{margin-top:18px;align-self:stretch}.tl.setc .two2 button{margin:0;padding-inline:10px;background:light-dark(#e2e2e8,#333337)}
+.resume{flex-direction:row;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;margin-bottom:16px;background:light-dark(#e3edfb,#152a48)}.tl.resume button{margin:0}
+.att{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.att small{display:block;color:var(--soft);font-size:15px}
+.mt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:10px 0}.mt i{grid-column:1/-1;height:8px;border-radius:4px;background:var(--line);overflow:hidden}.mt u{display:block;height:100%;border-radius:4px;background:var(--blue)}
+.xbar{position:sticky;top:57px;z-index:4;background:var(--tile);padding:8px max(5vw,16px,calc(50% - 540px))}.xbar>div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 14px}.xbar small{display:block;color:var(--soft);font-size:14px}.xbar button{min-height:44px;font-size:15px;padding:6px 14px}
+.xb{padding-top:24px}.xb .two{margin-top:0}.xb h2{font-size:clamp(24px,2.8vw,32px)}.xq{font-size:22px;margin:18px 0}
+.xb .opts button{gap:14px;background:var(--tile)}.xb .opts button:hover{background:light-dark(#ececf0,#28282b)}.xb .opts button>b{color:var(--soft)}.xb .opts .sel{background:light-dark(#dfeafb,#17325a)!important;color:var(--ink);box-shadow:inset 0 0 0 2px var(--link)}.xb .opts button[aria-pressed=true]{color:var(--ink)}
+.pal{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}.pal button{width:44px;padding:0;border-radius:12px;font-size:15px;background:none;box-shadow:inset 0 0 0 1px var(--line)}.pal .an{background:light-dark(#dfeafb,#17325a)}.pal .cur{box-shadow:inset 0 0 0 2px var(--ink)}.pal .fl{text-decoration:underline 3px #e5484d;text-underline-offset:5px}
+.aud{background:var(--tile);border-radius:24px;padding:26px;text-align:center;margin:18px 0}.aud p{margin:10px auto 0}
+.score{text-align:center}.score .num{display:block;font-size:clamp(72px,12vw,132px)}.score .num small{font-size:.32em;color:var(--soft);letter-spacing:-.02em}.score p{margin-inline:auto}.rh{margin-top:34px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}.four,.six{grid-template-columns:repeat(2,minmax(0,1fr))}.sets{grid-template-columns:minmax(0,1fr)}.modes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){header>div{flex-wrap:wrap;gap:0;padding-top:10px}nav{margin:0 -10px;width:calc(100% + 20px)}nav a{padding:0 10px}html{scroll-padding-top:176px}.xbar{top:91px}}
+@media(max-width:620px){.three{grid-template-columns:repeat(2,minmax(0,1fr))}.hot{grid-column:1/-1}.six .tl{min-height:190px}.six strong{font-size:23px}.photo img{object-position:14% 100%}.photo{min-height:86vh}.setc .two2{grid-template-columns:minmax(0,1fr)}.exam div{grid-template-columns:minmax(0,1fr);gap:6px}.train{width:210px}.tl,.modes button{border-radius:22px}.modes button{padding:20px}.opts.wide{grid-template-columns:minmax(0,1fr)}.opts.wide button{min-height:58px}.match{grid-template-columns:repeat(3,minmax(0,1fr))}.match button{min-height:88px;font-size:15px}.keysTip{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <header><div><a class="logo" href="#plan">Ligne 5</a><nav id="nav" aria-label="Lines"></nav></div></header>
 <main id="app"><div class="band hero"><h1>Every line leads to a 5.</h1><p>AP French review for the May 2027 exam.</p></div></main>
-<footer class="band"><p>Passages, audio scripts, people, places and survey figures are original practice material, not released exam questions. Exam format checked in December 2026 against <a href="https://apcentral.collegeboard.org/courses/ap-french-language-and-culture/exam">College Board's exam page</a>. AP is a trademark of the College Board, which did not make or endorse this site.</p></footer>
+<footer class="band"><p>Passages, audio scripts, people, places and survey figures are original practice material, not released exam questions. Exam format checked in December 2026 against <a href="https://apcentral.collegeboard.org/courses/ap-french-language-and-culture/exam">College Board's exam page</a>. AP is a trademark of the College Board, which did not make or endorse this site.</p><p>Photo: <a href="https://commons.wikimedia.org/wiki/File:Paris_sunset_as_seen_from_the_Pont_Alexandre_III,_5_July_2015.jpg">Paris sunset from the Pont Alexandre III</a> by Joe deSousa, public domain (CC0).</p></footer>
 <script src="words.js"></script>
 <script src="data.js"></script>
 <script src="app.js"></script>
+<script src="set2.js"></script>
+<script src="examens.js"></script>
 <script src="home.js"></script>
 <script src="mots.js"></script>
 <script src="start.js"></script>

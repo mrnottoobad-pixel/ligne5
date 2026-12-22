@@ -10,7 +10,7 @@ const app = $("#app");
 
 // ---------- saved progress ----------
 const KEY = "ligne5";
-const blank = () => ({ km: 0, best: 0, done: {}, days: {}, cards: {}, lost: {}, txt: {}, mine: {} });
+const blank = () => ({ km: 0, best: 0, done: {}, days: {}, cards: {}, lost: {}, txt: {}, mine: {}, exams: {}, qs: {} });
 let S = blank();
 try { S = Object.assign(S, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
 let ref = null, pushT = 0;
@@ -23,7 +23,7 @@ function merge(a, b) {
   o.km = Math.max(a.km || 0, b.km || 0); o.best = Math.max(a.best || 0, b.best || 0);
   o.days = Object.assign({}, b.days, a.days); o.done = Object.assign({}, b.done);
   for (const k in a.done) o.done[k] = Math.max(a.done[k], o.done[k] || 0);
-  for (const f of ["cards", "lost", "txt", "mine"]) { o[f] = Object.assign({}, b[f]); for (const k in a[f]) if (!o[f][k] || a[f][k].t >= o[f][k].t) o[f][k] = a[f][k]; }
+  for (const f of ["cards", "lost", "txt", "mine", "exams", "qs"]) { o[f] = Object.assign({}, b[f]); for (const k in a[f]) if (!o[f][k] || a[f][k].t >= o[f][k].t) o[f][k] = a[f][k]; }
   return o;
 }
 function gain(n) { S.km += n; S.days[today()] = 1; save(); }
@@ -129,15 +129,15 @@ const table = t => `<table><caption>${esc(t[0])}</caption><tr>${t[1].map(h => `<
 // ---------- lines ----------
 const THEMES = Object.keys(WORDS);
 const LINES = [
-  { id: "verbes", n: "1", c: "v", fr: "Verbes", en: "Conjugation and grammar", st: ["game", "grammar"], d: "M70 100H190L300 210V280" },
-  { id: "lecture", n: "2", c: "l", fr: "Lecture", en: "Reading comprehension", st: READS.map(r => r.id), d: "M530 70H440L320 190V280" },
-  { id: "ecoute", n: "3", c: "e", fr: "Écoute", en: "Listening comprehension", st: LISTENS.map(r => r.id), d: "M535 270H440L425 285H300" },
-  { id: "ecriture", n: "4", c: "r", fr: "Écriture", en: "Argumentative essay", st: ESSAYS.map(r => r.id), d: "M530 470H450L320 340V280" },
-  { id: "oral", n: "5", c: "o", fr: "Oral", en: "Project presentation and Q&A", st: ["plan", "talk", "qa"], d: "M80 480H170L290 360V280" },
-  { id: "mots", n: "6", c: "m", fr: "Mots", en: "Vocabulary", st: THEMES.map((_, i) => "w" + i), d: "M65 330H140L190 280H300" }
+  { id: "verbes", n: "1", c: "v", fr: "Verbes", en: "Conjugation and grammar", st: ["game", "grammar"] },
+  { id: "lecture", n: "2", c: "l", fr: "Lecture", en: "Reading comprehension", st: READS.map(r => r.id) },
+  { id: "ecoute", n: "3", c: "e", fr: "Écoute", en: "Listening comprehension", st: LISTENS.map(r => r.id) },
+  { id: "ecriture", n: "4", c: "r", fr: "Écriture", en: "Argumentative essay", st: ESSAYS.map(r => r.id) },
+  { id: "oral", n: "5", c: "o", fr: "Oral", en: "Project presentation and Q&A", st: ["plan", "talk", "qa"] },
+  { id: "mots", n: "6", c: "m", fr: "Mots", en: "Vocabulary", st: THEMES.map((_, i) => "w" + i) }
 ];
 const isDone = s => (S.done[s] || 0) >= 80;
-$("#nav").innerHTML = LINES.map(l => `<a style="--c:var(--${l.c})" href="#${l.id}">${l.fr}</a>`).join("");
+$("#nav").innerHTML = LINES.map(l => `<a style="--c:var(--${l.c})" href="#${l.id}">${l.fr}</a>`).join("") + `<a style="--c:var(--ink)" href="#examens">Exams</a>`;
 const head = (id, extra = "") => { const l = LINES.find(x => x.id === id); return `<div class="band head" style="--c:var(--${l.c})"><span class="b">${l.n}</span><h1>${l.fr}</h1><p>${l.en}. ${extra}</p></div>`; };
 
 const V = {};
